@@ -34,5 +34,4 @@ Laptop Price Predictor is a Machine Learning-powered web application that estima
 Predictions are based on the training dataset and may not fully reflect current market prices, newly launched laptop models, regional pricing differences, discounts, or fluctuations in hardware costs.
 
 ## 👨‍💻 Author
-
 **Saidas Subhadarshi**
